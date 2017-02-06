@@ -1,5 +1,5 @@
-**Dataset:** jmcauley.ucsd.edu/data/amazon/links.html
-
+**Dataset:** 
+[http://cseweb.ucsd.edu/~jmcauley/pdfs/sigir15.pdf](http://cseweb.ucsd.edu/~jmcauley/pdfs/sigir15.pdf)
 **Study materials:**
 * **Overview of Recommender Systems (Lecture 4):** http://cseweb.ucsd.edu/classes/fa15/cse255-a/
 * **Matrix Factorization Techniques:** https://datajobs.com/data-science-repo/Recommender-Systems-%5BNetflix%5D.pdf
