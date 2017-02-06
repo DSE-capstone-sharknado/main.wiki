@@ -8,5 +8,5 @@
 * **BPR:** http://www.algo.uni-konstanz.de/members/rendle/pdf/Rendle_et_al2009-Bayesian_Personalized_Ranking.pdf
 * **VBPR:** http://cseweb.ucsd.edu/~jmcauley/pdfs/aaai16.pdf 
 * **VBPR+Temporal:** http://cseweb.ucsd.edu/~jmcauley/pdfs/www16a.pdf
-* **CAFFE: **http://ucb-icsi-vision-group.github.io/caffe-paper/caffe.pdf
+* **CAFFE:** http://ucb-icsi-vision-group.github.io/caffe-paper/caffe.pdf
 * **Item grouping:** http://cseweb.ucsd.edu/~jmcauley/pdfs/sigir15.pdf
