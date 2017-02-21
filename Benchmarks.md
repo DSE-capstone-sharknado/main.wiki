@@ -12,6 +12,8 @@ Spark Notebook:
 https://dbc-f6057a15-2f8d.cloud.databricks.com/#notebook/102637
 
 #### Results:
+> 13 Min - Alex's MBP
+
 > Julus' Macbook Pro: 
 > `real	15m54.309s`
 > `user	15m45.995s`
