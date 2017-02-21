@@ -1,8 +1,15 @@
 ## BPR Speed Tests
 Goal: Test BPR code to see where it scales the best. The results are intended to inform our decision making process on what technology to use to scale our analysis.
 
-Code Tested:
+Code Tested (Local):
 https://github.com/DSE-capstone-sharknado/bpr/blob/master/sampling_test.py
+
+Commit: a7f0dbc 
+
+Test Date: 2017-02-20
+
+Spark Notebook:
+https://dbc-f6057a15-2f8d.cloud.databricks.com/#notebook/102637
 
 #### Results:
 > Julus' Macbook Pro: 
@@ -18,5 +25,7 @@ On Demand Driver (15 GB Memory, 8 Cores, 1 DBU)
 
 A Databricks Unit ("DBU") is a unit of Apache Spark processing capability per hour. Learn more
 Workers (30 GB Memory, 16 Cores, 2 DBU)
+
+
 
 
