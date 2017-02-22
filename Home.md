@@ -10,3 +10,7 @@
 * **VBPR+Temporal:** http://cseweb.ucsd.edu/~jmcauley/pdfs/www16a.pdf
 * **CAFFE:** http://ucb-icsi-vision-group.github.io/caffe-paper/caffe.pdf
 * **Item grouping:** http://cseweb.ucsd.edu/~jmcauley/pdfs/sigir15.pdf
+
+
+**Links**
+Simple matrix factorization in tensorflow: http://katbailey.github.io/post/from-both-sides-now-the-math-of-linear-regression/
