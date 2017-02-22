@@ -23,7 +23,7 @@ https://dbc-f6057a15-2f8d.cloud.databricks.com/#notebook/102637
 > `1 loops, best of 3: 14min 33s per loop`
 
 ### Cluster Setup
-On Demand Driver (15 GB Memory, 8 Cores, 1 DBU)
+On Demand Driver (15 GB Memory, 8 Cores, 1 DBU) x2
 
 A Databricks Unit ("DBU") is a unit of Apache Spark processing capability per hour. Learn more
 Workers (30 GB Memory, 16 Cores, 2 DBU)
